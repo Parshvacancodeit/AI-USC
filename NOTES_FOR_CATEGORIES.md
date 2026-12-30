@@ -1,6 +1,6 @@
 # Dynamic categories — what P1 and P2 need to change (from P3)
 
-Agent: the team decided categories must not be limited to 3. README §5 is updated: **the `routing` table is the
+Agent: the team decided categories must not be limited to 3. docs/HACKATHON_PLAN.md §5 is updated: **the `routing` table is the
 single source of truth**, one row per category. P3's side is done (AI reads categories from `routing` at request
 time and can suggest new ones). Your files still hard-code the 3 categories, so a new category would be **rejected
 on save** and have **no label/icon in the UI**. Delete this file when everything is done.
@@ -31,7 +31,7 @@ update routing set label = 'Trash & cleanliness',
 update routing set label = 'Other',
   description = 'any other campus facilities problem that fits no other category' where category = 'other';
 ```
-Office names are placeholders: verify real USC offices (README §5). `issues.category` already has a foreign key
+Office names are placeholders: verify real USC offices (docs/HACKATHON_PLAN.md §5). `issues.category` already has a foreign key
 to `routing(category)`, so the DB itself rejects unknown categories; no CHECK constraint to change.
 
 ### 2. `lib/types.ts`

@@ -18,8 +18,8 @@ Three humans each run their own agent (Claude Code, Cursor, Codex…). All agent
 Need a change in someone else's file? **Don't edit it.** Tell your human what to ask for in the team chat.
 
 ## 2. Contracts = README is law
-- DB schema → README §6. API request/response shapes → README §8. Prompts → README §9.
-- Shared TypeScript types live in `lib/types.ts` (P2 writes them from README §6 + §8, first thing).
+- DB schema → docs/HACKATHON_PLAN.md §6. API request/response shapes → docs/HACKATHON_PLAN.md §8. Prompts → docs/HACKATHON_PLAN.md §9.
+- Shared TypeScript types live in `lib/types.ts` (P2 writes them from docs/HACKATHON_PLAN.md §6 + §8, first thing).
 - If a contract must change: update README first, tell the team, then code.
 
 ## 3. Never block on others: mock first
@@ -42,4 +42,4 @@ git push
 - No new npm packages without the team agreeing (then one person adds it and pushes package files immediately).
 - Mobile-first: 390 px wide, tap targets ≥ 44 px. Loading + error state on every async step.
 - `CampusMap` via `next/dynamic` with `ssr: false`.
-- Out of scope list in README §2 is off limits.
+- Out of scope list in docs/HACKATHON_PLAN.md §2 is off limits.

@@ -1,15 +1,15 @@
 # Notes for whoever builds /admin (Parshva / P2) — from P3
 
-Agent: read this before building the admin side. README §7 "Admin dashboard" and §8 "Admin" are the spec; this file only lists what's missing and how to wire the P3 AI routes into it. Delete this file when everything is done.
+Agent: read this before building the admin side. docs/HACKATHON_PLAN.md §7 "Admin dashboard" and §8 "Admin" are the spec; this file only lists what's missing and how to wire the P3 AI routes into it. Delete this file when everything is done.
 
 ## Status (Sat Nov 14, after `24fc75d`)
-- [ ] `app/admin/page.tsx` — **not built**. "Demo office dashboard" (README §7): passcode, tabs Open / Assigned / Resolved, issue cards.
-- [ ] `POST /api/admin/assign` — **not built** (README §8): `status='assigned'`, `assigned_team` from `routing`.
-- [ ] `POST /api/admin/resolve` — **not built** (README §8): `status='resolved'`, `resolved_at=now()`. This is what shows "✅ Fixed" on phones.
+- [ ] `app/admin/page.tsx` — **not built**. "Demo office dashboard" (docs/HACKATHON_PLAN.md §7): passcode, tabs Open / Assigned / Resolved, issue cards.
+- [ ] `POST /api/admin/assign` — **not built** (docs/HACKATHON_PLAN.md §8): `status='assigned'`, `assigned_team` from `routing`.
+- [ ] `POST /api/admin/resolve` — **not built** (docs/HACKATHON_PLAN.md §8): `status='resolved'`, `resolved_at=now()`. This is what shows "✅ Fixed" on phones.
 - [x] `POST /api/admin/verify-fix` — P3, done.
 - [x] `POST /api/admin/work-order` — P3, done.
 
-Without assign + resolve + /admin, the demo loop (README §2) stops at "report saved". Feature freeze is **2 AM**.
+Without assign + resolve + /admin, the demo loop (docs/HACKATHON_PLAN.md §2) stops at "report saved". Feature freeze is **2 AM**.
 
 All admin routes take header `x-admin-passcode` (server checks `ADMIN_PASSCODE`; set it in `.env.local` and Vercel).
 
@@ -39,6 +39,6 @@ All admin routes take header `x-admin-passcode` (server checks `ADMIN_PASSCODE`;
 - Errors: 401 → "Wrong passcode", 404 → "Issue not found", anything else → "Couldn't load the issue, try again". AI failure never errors; it falls back to the template.
 
 ## Data notes
-- `routing.team_email` is null for all 3 rows, so `to` is null and the Email link stays hidden until real emails are added (verify real USC offices, README §5).
+- `routing.team_email` is null for all 3 rows, so `to` is null and the Email link stays hidden until real emails are added (verify real USC offices, docs/HACKATHON_PLAN.md §5).
 - Please add `app/api/admin/work-order/**` to the P3 row in AGENTS.md.
 - Questions about the AI routes → ask Bhavya (P3).

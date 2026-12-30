@@ -1,11 +1,11 @@
 # Notes for P2 (Supabase) — from P3
 
 P2's agent: please read this, act on it, then tell your human what's done. Delete this file (or tick the boxes) when everything is done.
-Checked read-only on Sat Nov 14 by P3. Tables, columns, routing rows and both public buckets match README §6.
+Checked read-only on Sat Nov 14 by P3. Tables, columns, routing rows and both public buckets match docs/HACKATHON_PLAN.md §6.
 
 ## Please confirm in the Supabase dashboard (P3 couldn't check these from code)
 - [ ] **Anonymous sign-ins enabled:** Authentication → Sign In / Providers → "Allow anonymous sign-ins". Without it `/api/reports` has no reporter id.
-- [ ] **Realtime on for `issues`:** Database → Publications → `supabase_realtime` includes `issues` (README §6 `alter publication ...`). Without it phones never show "Fixed".
+- [ ] **Realtime on for `issues`:** Database → Publications → `supabase_realtime` includes `issues` (docs/HACKATHON_PLAN.md §6 `alter publication ...`). Without it phones never show "Fixed".
 
 ## Vercel env vars
 - [ ] `NEXT_PUBLIC_SUPABASE_URL` must be the **base URL** `https://<project>.supabase.co`. Don't use the `.../rest/v1/` API URL; every query fails with "Invalid path specified in request URL".
