@@ -35,7 +35,7 @@ Create the tables with the files in `supabase/`, starting with `schema.sql` and 
 
 ## Who built what
 
-- **[Parshva Patel](https://github.com/Parshvacancodeit)** (team lead): campus map, report flow, building detection, place-based routing, live updates and the admin console
+- **[Parshva Patel](https://github.com/Parshvacancodeit)**: Campus map, report flow, building detection, place-based routing, live updates and the admin console
 - **[Bhavya Patel](https://github.com/BhavyaPatel19)**: Claude integration, duplicate matching, face blurring, the office approval loop, triage and tests
 - Built together with a third teammate
 
